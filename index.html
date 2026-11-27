@@ -6,19 +6,51 @@
     <title>Dra. Sophie Laurent | Geriatra em Curvelo</title>
     <meta
       name="description"
-      content="Demonstração. Dra. Sophie Laurent, geriatra fictícia, atende na clínica em Curvelo, particular e por convênio."
+      content="Geriatra em Curvelo. Consulta na clínica, particular e por convênio, com tempo para o paciente e a família."
+    />
+    <link rel="canonical" href="https://landing-dra-medica-exemplo.vercel.app/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:title" content="Dra. Sophie Laurent | Geriatra em Curvelo" />
+    <meta
+      property="og:description"
+      content="Geriatra em Curvelo. Consulta na clínica, particular e por convênio, com tempo para o paciente e a família."
+    />
+    <meta property="og:url" content="https://landing-dra-medica-exemplo.vercel.app/" />
+    <meta
+      property="og:image"
+      content="https://landing-dra-medica-exemplo.vercel.app/assets/sophie-hero.webp"
     />
     <meta name="theme-color" content="#F3F7F6" />
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500;1,9..144,600&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600&family=Fraunces:ital,opsz,wght@0,9..144,500;1,9..144,500&display=swap"
       rel="stylesheet"
     />
-    <link rel="preload" as="image" href="assets/sophie-hero.jpg" />
+    <link rel="preload" as="image" href="assets/sophie-hero.webp" />
     <link rel="stylesheet" href="styles.css" />
     <script>document.documentElement.classList.add("js");</script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Physician",
+        "name": "Dra. Sophie Laurent",
+        "description": "Página de demonstração. Cadastro fictício de uma geriatra que atende na clínica, em Curvelo.",
+        "medicalSpecialty": "GeriatricMedicine",
+        "url": "https://landing-dra-medica-exemplo.vercel.app/",
+        "image": "https://landing-dra-medica-exemplo.vercel.app/assets/sophie-hero.webp",
+        "telephone": "000000000",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Rua das Acácias, 120",
+          "addressLocality": "Curvelo",
+          "addressRegion": "MG",
+          "addressCountry": "BR"
+        }
+      }
+    </script>
   </head>
   <body>
     <p class="demo-bar">Demonstração · modelo genérico</p>
@@ -26,12 +58,12 @@
 
     <div class="topbar">
       <div class="wrap topbar-inner">
-        <span>Curvelo · MG</span>
+        <span class="topbar-place">Curvelo · MG</span>
         <p class="topbar-rest">
           <span>Seg–sex, 8h–18h</span>
           <a
             href="https://wa.me/000000000?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Dra.%20Sophie%20Laurent%20e%20quero%20agendar%20uma%20consulta."
-            >WhatsApp 000000000</a
+            >WhatsApp</a
           >
         </p>
       </div>
@@ -91,15 +123,18 @@
               <a
                 class="btn"
                 href="https://wa.me/000000000?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Dra.%20Sophie%20Laurent%20e%20quero%20agendar%20uma%20consulta."
-                >Agendar consulta</a
+                >WhatsApp</a
               >
-              <a class="btn btn-ghost" href="#convenio">Ver convênio e clínica</a>
+              <a class="btn btn-ghost" href="tel:000000000">Ligar</a>
             </div>
+            <a class="text-link" href="#convenio">Ver convênio e clínica</a>
           </div>
           <div class="hero-frame">
             <img
-              src="assets/sophie-hero.jpg"
-              alt="Retrato da Dra. Sophie Laurent, loira, de olhos azuis, usando jaleco branco."
+              src="assets/sophie-hero.webp"
+              width="864"
+              height="1152"
+              alt="Retrato da Dra. Sophie Laurent, loira, de olhos azuis, de jaleco branco, diante de uma parede clara."
               fetchpriority="high"
             />
           </div>
@@ -193,6 +228,40 @@
               <p>Banho, comida, caminhada: o que a pessoa ainda faz sozinha e o que a família ajusta.</p>
             </li>
           </ul>
+          <p class="section-cta">
+            <a
+              class="btn"
+              href="https://wa.me/000000000?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Dra.%20Sophie%20Laurent%20e%20quero%20agendar%20uma%20consulta."
+              >Agendar no WhatsApp</a
+            >
+          </p>
+        </div>
+      </section>
+
+      <section class="levar" id="levar">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="eyebrow">Primeira consulta</p>
+            <h2>O que levar</h2>
+            <p>
+              Três coisas deixam a primeira conversa mais útil, para o paciente
+              e para quem cuida.
+            </p>
+          </div>
+          <ul class="levar-list">
+            <li>
+              <h3>Lista de remédios</h3>
+              <p>Os que usa hoje, com a dose, inclusive vitaminas e os comprados sem receita.</p>
+            </li>
+            <li>
+              <h3>Exames recentes</h3>
+              <p>Os de sangue e os de imagem dos últimos meses, se estiverem em casa.</p>
+            </li>
+            <li>
+              <h3>Um acompanhante</h3>
+              <p>Filho, filha ou quem cuida no dia a dia. A conversa fica mais completa.</p>
+            </li>
+          </ul>
         </div>
       </section>
 
@@ -202,8 +271,8 @@
             <p class="eyebrow">Como funciona</p>
             <h2>A consulta é na clínica</h2>
             <p class="lead-tight">
-              Dois caminhos, o mesmo cuidado: a primeira avaliação na clínica e
-              o retorno, particular ou por convênio.
+              A primeira consulta, o retorno e a forma de pagamento são
+              combinados na clínica, cada um no seu lugar.
             </p>
             <div class="caminhos">
               <article class="caminho">
@@ -212,19 +281,25 @@
                 <p>
                   A primeira avaliação é na Clínica Aurora, no Centro de
                   Curvelo. Há tempo para a história, para os exames que você já
-                  trouxer e para as dúvidas da família. O atendimento é na
-                  clínica. Não faço visita em domicílio.
+                  trouxer e para as dúvidas da família.
+                </p>
+              </article>
+              <article class="caminho">
+                <p class="pilar-n">02</p>
+                <h3>Retorno</h3>
+                <p>
+                  O retorno acompanha a evolução, revisa os remédios e combina
+                  o que observar em casa. O intervalo muda de pessoa para
+                  pessoa.
                 </p>
               </article>
               <article class="caminho caminho-suave">
-                <p class="pilar-n">02</p>
+                <p class="pilar-n">03</p>
                 <h3>Convênio ou particular</h3>
                 <p>
-                  O retorno acompanha a evolução, revisa os remédios e combina
-                  o que observar em casa. A consulta pode ser particular ou por
-                  convênio.
+                  A consulta pode ser particular ou por convênio. A lista abaixo
+                  é um exemplo, para trocar pelos planos da clínica.
                 </p>
-                <p class="chip-label">Lista de exemplo. Troque pelos convênios da clínica.</p>
                 <ul class="chips" aria-label="Convênios de exemplo">
                   <li>Unimed</li>
                   <li>IPSEMG</li>
@@ -236,11 +311,13 @@
           </div>
           <figure class="consulta-foto">
             <img
-              src="assets/sophie-consulta.jpg"
-              alt="Dra. Sophie Laurent em pé, de jaleco branco, em um consultório claro com mesa de madeira e cadeira rosa."
+              src="assets/clinica-espaco.webp"
+              width="1152"
+              height="864"
+              alt="Consultório vazio, com mesa de madeira clara, cadeira branca e janela."
               loading="lazy"
             />
-            <figcaption>Consulta presencial, na clínica, em Curvelo.</figcaption>
+            <figcaption>O espaço da consulta, na clínica, em Curvelo.</figcaption>
           </figure>
         </div>
       </section>
@@ -251,21 +328,29 @@
             <p class="eyebrow">Sobre</p>
             <h2>Escuta antes da receita</h2>
             <p>
-              Sophie Laurent tem 29 anos e é médica geriatra. Escolheu a
-              especialidade porque acredita que envelhecer bem começa cedo: na
-              escuta, na prevenção e no respeito à história de cada pessoa. A
-              formação é recente. O atendimento é próximo e explicado com calma.
+              Sou a Sophie Laurent, médica geriatra. Escolhi a especialidade
+              porque acredito que envelhecer bem começa cedo: na escuta, na
+              prevenção e no respeito à história de cada pessoa. O atendimento
+              é próximo e explicado com calma.
             </p>
             <p>
-              Hoje as consultas são presenciais, na clínica, em Curvelo.
-              Particular e convênio.
+              Fiz graduação em Medicina pela Faculdade Aurora. Depois,
+              residência em Clínica Médica e em Geriatria. Tenho título de
+              especialista em Geriatria. Esses dados de formação são de
+              exemplo.
+            </p>
+            <p>
+              Hoje atendo presencialmente, na clínica, em Curvelo. Particular e
+              convênio.
             </p>
             <p class="cred">CRM-MG 000000 · RQE 00000 · registro de demonstração</p>
           </div>
           <figure class="sobre-foto">
             <img
-              src="assets/sophie-sobre.jpg"
-              alt="Retrato da Dra. Sophie Laurent, loira, de olhos azuis, com jaleco branco e a mão próxima ao peito."
+              src="assets/sophie-sobre.webp"
+              width="864"
+              height="1152"
+              alt="Dra. Sophie Laurent sentada à mesa de um consultório neutro, de jaleco branco."
               loading="lazy"
             />
           </figure>
@@ -332,6 +417,13 @@
               <footer>Lúcia M. · paciente · exemplo</footer>
             </blockquote>
           </div>
+          <p class="section-cta">
+            <a
+              class="btn"
+              href="https://wa.me/000000000?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Dra.%20Sophie%20Laurent%20e%20quero%20agendar%20uma%20consulta."
+              >Agendar no WhatsApp</a
+            >
+          </p>
         </div>
       </section>
 
@@ -373,9 +465,9 @@
             <details>
               <summary>Onde fica o atendimento? Você vai em casa?</summary>
               <p>
-                Na Clínica Aurora, no Centro de Curvelo, em Minas Gerais.
-                Não faço visita em casa. O endereço deste site é genérico, só
-                para o modelo.
+                Na Clínica Aurora, Rua das Acácias, 120, no Centro de Curvelo.
+                Não faço visita em casa. O endereço deste site é de
+                demonstração.
               </p>
             </details>
             <details>
@@ -395,17 +487,19 @@
           <div class="contato-copy">
             <p class="eyebrow">Contato</p>
             <h2>Agende em Curvelo.</h2>
-            <p>
-              A consulta é presencial, na clínica, em horário comercial.
-            </p>
+            <p>A consulta é presencial, na clínica, em horário comercial.</p>
             <dl class="contato-lista">
               <div>
-                <dt>Clínica</dt>
-                <dd>Clínica Aurora · Centro</dd>
+                <dt>Endereço</dt>
+                <dd>Rua das Acácias, 120, Centro, Curvelo — MG</dd>
               </div>
               <div>
-                <dt>Cidade</dt>
-                <dd>Curvelo — MG</dd>
+                <dt>Acesso</dt>
+                <dd>Térreo, com rampa e elevador. Há vaga na rua. O caminho cabe cadeira de rodas.</dd>
+              </div>
+              <div>
+                <dt>Também atendo</dt>
+                <dd>Famílias de Felixlândia, Inimutaba, Corinto, Morro da Garça e Buenópolis.</dd>
               </div>
               <div>
                 <dt>Horário</dt>
@@ -413,6 +507,15 @@
               </div>
               <div>
                 <dt>WhatsApp</dt>
+                <dd>
+                  <a
+                    href="https://wa.me/000000000?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Dra.%20Sophie%20Laurent%20e%20quero%20agendar%20uma%20consulta."
+                    >000000000</a
+                  >
+                </dd>
+              </div>
+              <div>
+                <dt>Telefone</dt>
                 <dd><a href="tel:000000000">000000000</a></dd>
               </div>
               <div>
@@ -424,19 +527,32 @@
                 </dd>
               </div>
             </dl>
-            <a
-              class="btn"
-              href="https://wa.me/000000000?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Dra.%20Sophie%20Laurent%20e%20quero%20agendar%20uma%20consulta."
-              >Agendar no WhatsApp</a
-            >
+            <div class="contato-actions">
+              <a
+                class="btn"
+                href="https://wa.me/000000000?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Dra.%20Sophie%20Laurent%20e%20quero%20agendar%20uma%20consulta."
+                >WhatsApp</a
+              >
+              <a class="btn btn-ghost" href="tel:000000000">Ligar</a>
+            </div>
           </div>
           <div class="lugar">
             <p class="eyebrow">Onde</p>
             <p class="lugar-city">Curvelo</p>
-            <p class="lugar-area">Centro · Minas Gerais</p>
-            <p>
-              Clínica Aurora. Endereço genérico de demonstração, sem número de
-              rua.
+            <p class="lugar-area">Rua das Acácias, 120 · Centro</p>
+            <p>Endereço de demonstração. A clínica fictícia não tem ficha real no Google.</p>
+            <iframe
+              class="mapa"
+              title="Mapa do Centro de Curvelo"
+              src="https://maps.google.com/maps?q=Rua%20das%20Ac%C3%A1cias%2C%20120%2C%20Centro%2C%20Curvelo%2C%20MG&amp;z=16&amp;output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+            <p class="lugar-links">
+              <a
+                href="https://www.google.com/maps/search/?api=1&amp;query=Rua+das+Acacias+120+Centro+Curvelo+MG"
+                >Avaliações no Google</a
+              >
             </p>
           </div>
         </div>

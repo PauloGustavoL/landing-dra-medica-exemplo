@@ -79,17 +79,33 @@ a {
 
 .skip {
   position: absolute;
-  left: 12px;
-  top: -48px;
-  z-index: 80;
-  padding: 10px 14px;
-  border-radius: 8px;
-  background: var(--white);
-  color: var(--ink);
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
 }
 
 .skip:focus {
+  position: fixed;
   top: 8px;
+  left: 8px;
+  z-index: 80;
+  width: auto;
+  height: auto;
+  margin: 0;
+  padding: 10px 14px;
+  overflow: visible;
+  clip: auto;
+  clip-path: none;
+  white-space: normal;
+  border-radius: 8px;
+  background: var(--white);
+  color: var(--ink);
 }
 
 .wrap {
@@ -130,7 +146,7 @@ a {
 
 .topbar a {
   color: var(--ink);
-  font-weight: 700;
+  font-weight: 600;
 }
 
 .header {
@@ -267,7 +283,7 @@ body.nav-open .nav-toggle span:nth-child(3) {
   background: var(--sea);
   color: #fff;
   font-size: 1.125rem;
-  font-weight: 700;
+  font-weight: 600;
   line-height: 1.2;
   text-align: center;
   text-decoration: none;
@@ -299,7 +315,7 @@ body.nav-open .nav-toggle span:nth-child(3) {
 .eyebrow {
   color: var(--sea);
   font-size: 1rem;
-  font-weight: 700;
+  font-weight: 600;
   letter-spacing: 0.06em;
   text-transform: uppercase;
 }
@@ -385,7 +401,12 @@ section {
   gap: 16px;
 }
 
-.hero-actions {
+.section-cta {
+  margin-top: 28px;
+}
+
+.hero-actions,
+.contato-actions {
   display: flex;
   flex-wrap: wrap;
   gap: 12px;
@@ -452,7 +473,7 @@ section {
 }
 
 .text-link {
-  font-weight: 700;
+  font-weight: 600;
 }
 
 .temas-grid {
@@ -469,6 +490,27 @@ section {
 }
 
 .temas-grid h3 {
+  margin-bottom: 8px;
+}
+
+.levar {
+  background: var(--white);
+}
+
+.levar-list {
+  display: grid;
+  gap: 16px;
+  margin-top: 28px;
+}
+
+.levar-list li {
+  padding: 22px 22px 24px;
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  background: var(--ivory);
+}
+
+.levar-list h3 {
   margin-bottom: 8px;
 }
 
@@ -616,7 +658,7 @@ blockquote footer {
   padding: 16px 0;
   cursor: pointer;
   font-size: 1.15rem;
-  font-weight: 700;
+  font-weight: 600;
   list-style: none;
 }
 
@@ -667,7 +709,7 @@ blockquote footer {
 }
 
 .contato-lista dd {
-  font-weight: 700;
+  font-weight: 600;
   overflow-wrap: anywhere;
 }
 
@@ -689,7 +731,20 @@ blockquote footer {
 
 .lugar-area {
   font-size: 1.25rem;
-  font-weight: 700;
+  font-weight: 600;
+}
+
+.lugar-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+}
+
+.mapa {
+  width: 100%;
+  height: 280px;
+  border: 0;
+  border-radius: 20px;
 }
 
 .footer {
@@ -764,6 +819,26 @@ blockquote footer {
     overflow: hidden;
   }
 
+  .demo-bar {
+    padding: 4px 12px;
+    line-height: 1.3;
+  }
+
+  .topbar-inner,
+  .topbar-rest {
+    flex-wrap: nowrap;
+  }
+
+  .topbar-inner {
+    min-height: 0;
+    padding: 6px 0;
+    gap: 8px;
+  }
+
+  .header-inner {
+    min-height: 60px;
+  }
+
   .wa-dock {
     display: flex;
     position: fixed;
@@ -778,7 +853,7 @@ blockquote footer {
     border-radius: 999px;
     background: var(--sea);
     color: #fff;
-    font-weight: 700;
+    font-weight: 600;
     text-decoration: none;
     box-shadow: 0 10px 28px rgba(58, 46, 51, 0.18);
   }
@@ -787,16 +862,30 @@ blockquote footer {
     padding-bottom: calc(76px + env(safe-area-inset-bottom));
   }
 
-  body.nav-open .wa-dock {
+  body.nav-open .wa-dock,
+  .wa-dock.is-hidden {
+    display: none;
+  }
+}
+
+@media (max-width: 420px) {
+  .topbar-place {
     display: none;
   }
 }
 
 @media (max-width: 640px) {
   .hero-actions,
-  .hero-actions .btn,
-  .contato-copy .btn {
+  .contato-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
     width: 100%;
+  }
+
+  .hero-actions .btn,
+  .contato-actions .btn {
+    width: 100%;
+    padding: 0 10px;
   }
 }
 
@@ -863,7 +952,8 @@ blockquote footer {
     height: 100%;
   }
 
-  .temas-grid {
+  .temas-grid,
+  .levar-list {
     grid-template-columns: 1fr 1fr 1fr;
   }
 

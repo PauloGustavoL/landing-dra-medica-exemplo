@@ -35,4 +35,15 @@
 
   if (mq.addEventListener) mq.addEventListener("change", sync);
   else mq.addListener(sync);
+
+  var dock = document.querySelector(".wa-dock");
+  var heroActions = document.querySelector(".hero-actions");
+  if (dock && heroActions && "IntersectionObserver" in window) {
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        dock.classList.toggle("is-hidden", entry.isIntersecting);
+      });
+    }, { threshold: 0.15 });
+    observer.observe(heroActions);
+  }
 })();
